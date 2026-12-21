@@ -1,10 +1,10 @@
 from setuptools import setup, find_packages
 
 setup(
-    name= "src",
+    name="ml_project",
     version="0.0.0",
-    packages=find_packages(),
-    author = "jigar",
-    install_requires = []
-
+    package_dir={"": "src"},
+    packages=find_packages(where="src"),
+    author="jigar",
+    install_requires=[],
 )
